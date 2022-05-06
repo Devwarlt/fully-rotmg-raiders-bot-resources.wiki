@@ -1,4 +1,4 @@
-### Legends
+# Legends
 
 | Type | Description |
 | --- | --- |
@@ -14,10 +14,14 @@
 | [`purge`](#command-purge) | - |
 | [`verify`](#command-verify) | `v` |
 | [`user_info`](#command-user-info) | `ui` |
+| [`headcount`](#command-headcount) | `hc` |
+| [`key_check`](#command-key-check) | `kc` |
+| [`key`](#command-key) | `k` |
+| [`afk`](#command-afk) | `afk` |
 
 ---
 
-# Command: `Promote`¹²³
+### Command: `Promote`¹²³
 
 > Go back to [top](#all-commands) of documentation.
 
@@ -40,7 +44,7 @@ Example:
 
 ---
 
-# Command: `Purge`¹²³
+### Command: `Purge`¹²³
 
 > Go back to [top](#all-commands) of documentation.
 
@@ -66,7 +70,7 @@ Examples:
 
 ---
 
-# Command: `Verify`¹²³
+### Command: `Verify`¹²³
 
 > Go back to [top](#all-commands) of documentation.
 
@@ -90,7 +94,7 @@ Example:
 
 ---
 
-# Command: `User Info`³
+### Command: `User Info`³
 
 > Go back to [top](#all-commands) of documentation.
 
@@ -109,4 +113,103 @@ Parameters:
 
 Example:
    -ui @User
+```
+
+---
+
+### Command: `Headcount`
+
+> Go back to [top](#all-commands) of documentation.
+
+```shell
+Usage:
+   -hc <type>
+
+Aliases:
+   hc, headcount
+
+Description:
+   Start a new raid headcount on server, this command requires organizer permissions.
+
+Parameters:
+   type: raid type (string)
+
+Example:
+   -hc o3
+```
+
+---
+
+### Command: `Key Check`
+
+> Go back to [top](#all-commands) of documentation.
+
+```shell
+Usage:
+   -kc
+
+Aliases:
+   kc, key_check
+
+Description:
+   Start a quick key check, displaying all registered keys from raids.
+
+Parameters:
+   -
+
+Example:
+   -kc
+```
+
+---
+
+### Command: `Key`
+
+> Go back to [top](#all-commands) of documentation.
+
+```shell
+Usage:
+   -k <amount> <type[]>
+
+Aliases:
+   k, key
+
+Description:
+   Notify all organizers when a raider is willing to pop a key.
+
+Parameters:
+   amount: number of keys (int)
+   type: ket type (string)
+
+Examples:
+   -k 1 inc
+   -k 2 sword
+   -k 3 vial
+   -k 9 shatters
+   -k 20 lh
+```
+
+---
+
+### Command: `AFK`
+
+> Go back to [top](#all-commands) of documentation.
+
+```shell
+Usage:
+   -afk <type> <location[]>
+
+Aliases:
+   raid, afk
+
+Description:
+   Start a new raid on server, this command requires organizer permissions.
+
+Parameters:
+   type: raid type (string)
+   location: location of raid (string[])
+
+Examples:
+   -afk o3 uss3 demon
+   -afk shatters uss3 right
 ```
