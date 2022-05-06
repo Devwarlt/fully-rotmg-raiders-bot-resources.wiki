@@ -1,3 +1,5 @@
+> ⚠️ This documentation is compatible with version `1.3.1` or previous.
+
 # Legends
 
 | Type | Description |
