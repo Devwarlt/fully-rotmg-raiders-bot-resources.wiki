@@ -175,6 +175,7 @@ Example:
 ```shell
 Usage:
    -k <amount> <type[]>
+   -k <amount> <socket_guild_user> <type[]>
 
 Aliases:
    k, key
@@ -185,6 +186,7 @@ Description:
 Parameters:
    amount: number of keys (int)
    type: ket type (string)
+   socket_guild_user: user mention (SocketGuildUser)
 
 Examples:
    -k 1 inc
@@ -192,6 +194,7 @@ Examples:
    -k 3 vial
    -k 9 shatters
    -k 20 lh
+   -k 5 @User fungal
 ```
 
 ---
