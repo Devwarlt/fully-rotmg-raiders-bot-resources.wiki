@@ -1,12 +1,13 @@
-> ⚠️ This documentation is compatible with version `1.3.1` or previous.
+> ⚠️ This documentation is compatible with version `1.3.2` or previous.
 
 # Legends
 
 | Type | Description |
 | --- | --- |
 | ¹ | Requires **Helper** role permissions. |
-| ² | Requires **Moderator** role permissions. |
-| ³ | Requires **Founder** role permissions. |
+| ² | Requires **Officer** role permissions. |
+| ³ | Requires **Moderator** role permissions. |
+| ¨ | Requires **Founder** role permissions. |
 
 # All commands
 
@@ -20,10 +21,12 @@
 | [`key_check`](#command-key-check) | `kc` |
 | [`key`](#command-key) | `k` |
 | [`afk`](#command-afk) | `afk` |
+| [`demote`](#command-demote) | `d` |
+| [`update_database`](#command-update-database) | `ud` |
 
 ---
 
-### Command: `Promote`¹²³
+### Command: `Promote`¹²³¨
 
 > Go back to [top](#all-commands) of documentation.
 
@@ -46,7 +49,7 @@ Example:
 
 ---
 
-### Command: `Purge`¹²³
+### Command: `Purge`¹²³¨
 
 > Go back to [top](#all-commands) of documentation.
 
@@ -72,7 +75,7 @@ Examples:
 
 ---
 
-### Command: `Verify`¹²³
+### Command: `Verify`¹²³¨
 
 > Go back to [top](#all-commands) of documentation.
 
@@ -96,7 +99,7 @@ Example:
 
 ---
 
-### Command: `User Info`³
+### Command: `User Info`¨
 
 > Go back to [top](#all-commands) of documentation.
 
@@ -214,4 +217,50 @@ Parameters:
 Examples:
    -afk o3 uss3 demon
    -afk shatters uss3 right
+```
+
+---
+
+### Command: `Demote`¹²³¨
+
+> Go back to [top](#all-commands) of documentation.
+
+```shell
+Usage:
+   -d <socket_guild_user>
+
+Aliases:
+   d, demote
+
+Description:
+   Demotes a raider to a lower role, this command requires moderation permissions.
+
+Parameters:
+   socket_guild_user: user mention (SocketGuildUser)
+
+Example:
+   -d @User
+```
+
+---
+
+### Command: `Update Database`¨
+
+> Go back to [top](#all-commands) of documentation.
+
+```shell
+Usage:
+   -ud
+
+Aliases:
+   ud, update_database
+
+Description:
+   Fetch and update all raiders that aren't registered on database.
+
+Parameters:
+   -
+
+Example:
+   -ud
 ```
