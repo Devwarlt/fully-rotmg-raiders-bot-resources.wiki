@@ -1,4 +1,4 @@
-> ⚠️ This documentation is compatible with version `1.3.2` or previous.
+> ⚠️ This documentation is compatible with version `1.3.2` or greater.
 
 # Legends
 
