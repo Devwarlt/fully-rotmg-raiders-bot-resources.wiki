@@ -1,8 +1,8 @@
-> ⚠️ This section is designed to members part of Staff who got permissions to apply `warning` to users that break or disobey any rule from Raiders server.
+> ⚠️ This documentation is compatible with version `1.3.2` or greater.
 
 # Disclaimer
 
-By default, all users start with 0 out of **15** warning level points. When max number of warning level points reach its limit or surpass that value, user is automatically suspended from a specific period of time, see below:
+This section is designed to members part of Staff who got permissions to apply `warning` to users that break or disobey any rule from Raiders server. By default, all users start with 0 out of **15** warning level points. When max number of warning level points reach its limit or surpass that value, user is automatically suspended from a specific period of time, see below:
 
 | Suspension by warnings | Penalty | Is allowed to appeal review? |
 | --- | --- | --- |
