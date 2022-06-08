@@ -14,16 +14,16 @@ This section is designed to members part of Staff who got permissions to apply `
 
 ---
 
-# Warning Levels
+# Warnings
 
-| Warning Level | Reason |
-| --- | --- |
-| 1 | [warning 1a: leaking location](#warning-1a-leaking-location-to-a-banned-or-suspended-user) |
+| Warning Code | Warning Level | Reason |
+| --- | --- | --- |
+| `1a` | 1 | [warning 1a: leaking location](#warning-1a-leaking-location-to-a-banned-or-suspended-user) |
 
 ---
 
 # Warning 1a: `leaking location to a banned or suspended user`.
 
-> Back to the [top](#warning-levels) of documentation.
+> Back to the [top](#warnings) of documentation.
 
 **About:** once a registered Raider leak the raid location to someone else, that is banned or suspended from the server, and the Organizer or moderator role notice this incident, hence it does apply into this warning definition.
